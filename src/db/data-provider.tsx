@@ -25,6 +25,7 @@ export function createQueryClient(): QueryClient {
 export function DataProvider({ children, connection, queryClient }: DataProviderProps) {
   useEffect(
     () =>
+      // eslint-disable-next-line react-you-might-not-need-an-effect/no-pass-data-to-parent -- a subscription to the database's writes (an external store), not data passed up: the query client is shared, not the parent's state
       connection.subscribe(() => {
         void queryClient.invalidateQueries();
       }),
