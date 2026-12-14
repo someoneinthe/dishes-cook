@@ -71,7 +71,7 @@
     "eslint-plugin-testing-library": "^7.16.3",
     "eslint-plugin-unicorn": "^80.0.0",
     "eslint-plugin-unused-imports": "^4.4.1",
-    "expo-doctor": "^1.21.8",
+    "expo-doctor": "^1.21.9",
     "husky": "^9.1.7",
     "jest": "^30.5.2",
     "jest-cucumber": "^4.5.0",
